@@ -73,6 +73,9 @@ I study COVID-19-induced job losses using administrative data on the universe of
 **Motghare, S. Fiber Broadband and Local Hiring. _In progress_**\
 *Fiber internet brings more job postings and faster hiring, mostly in denser places.*
 
+**Motghare, S. Pay Transparency Mandates and Vacancy Duration. _In progress_**\
+*Laws requiring pay in job ads make more ads show pay, but jobs don't fill any faster.*
+
 <!--
 **Evaluating Right-to-Work laws using Census data,** (with Ye Ji Kee and [Yong Suk Lee](https://keough.nd.edu/profile/yong-suk-lee/))\
 *How do RTW laws affect the labor market, automation technology adoption, and firm productivity?*
