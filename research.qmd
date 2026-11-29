@@ -67,6 +67,9 @@ I study COVID-19-induced job losses using administrative data on the universe of
 **Hyman, B., Motghare, S., Segal, K., and [von Wachter, T.](http://www.econ.ucla.edu/tvwachter/) Experimental Evidence on the Effect of Case Management in the Reemployment Services and Eligibility Assessment (RESEA) Program. _In design_**\
 *Do unemployed workers get back to work faster with more intensive case management?*
 
+**Motghare, S. Demand for AI Skills: Evidence from Job Postings Data. _In progress_**\
+*Which jobs ask for AI skills, and how fast is that demand growing?*
+
 <!--
 **Evaluating Right-to-Work laws using Census data,** (with Ye Ji Kee and [Yong Suk Lee](https://keough.nd.edu/profile/yong-suk-lee/))\
 *How do RTW laws affect the labor market, automation technology adoption, and firm productivity?*
