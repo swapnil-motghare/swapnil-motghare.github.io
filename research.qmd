@@ -24,6 +24,14 @@ I study how New York City taxicab drivers change their work hours in response to
 
 ## Working papers
 
+**Motghare, S. (2026). [Demand for AI Skills: Evidence from Job Postings Data.](files/ai_skills_paper.pdf)**\
+*Job ads asking for AI skills are almost five times as common as before ChatGPT, and the growth is mostly within existing jobs rather than new ones.*
+
+<details>
+  <summary>Abstract</summary>
+We study employer demand for artificial intelligence (AI) skills in 173.2 million US job postings from January 2018 to August 2026. The share of jobs requiring AI skills rose from 0.37 percent before ChatGPT to 1.82 percent in August 2026, and 80 percent of this rise came after July 2025. The share grew in every industry and state, but computer, mathematical and management occupations still hold most AI postings. Demand is higher in occupations more exposed to AI and where Claude is used more. However, almost half of high-exposure occupations have little AI demand, and changes in demand and Claude use are barely related. New AI job titles hold only 0.63 percent of AI postings. Instead, AI demand grew inside existing jobs, and highly exposed occupations shifted from general software toward job-specific skills. Together, these results offer an early look at the demand side of AI adoption, and show that neither exposure nor usage fully captures where employers ask for AI skills.
+</details>
+
 **Motghare, S. and [Kamble, V. V.](https://vikrant-v-kamble.github.io/) (2026). [Intertemporal Elasticity of Labor Supply: Evidence from New York City Taxicab Drivers Using a New Instrument.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7288558) _Under review at Labour Economics_**\
 *Workers work more when wages are high*
 
@@ -66,9 +74,6 @@ I study COVID-19-induced job losses using administrative data on the universe of
 
 **Hyman, B., Motghare, S., Segal, K., and [von Wachter, T.](http://www.econ.ucla.edu/tvwachter/) Experimental Evidence on the Effect of Case Management in the Reemployment Services and Eligibility Assessment (RESEA) Program. _In design_**\
 *Do unemployed workers get back to work faster with more intensive case management?*
-
-**Motghare, S. Demand for AI Skills: Early Evidence from Job Postings Data. _In progress_**\
-*Since ChatGPT, job ads asking for AI skills have grown fourfold, mostly within existing jobs rather than as new ones.*
 
 **Motghare, S. Fiber Broadband and Local Hiring. _In progress_**\
 *Fiber internet brings more job postings and faster hiring, mostly in denser places.*
