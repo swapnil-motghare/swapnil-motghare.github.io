@@ -24,7 +24,7 @@ I study how New York City taxicab drivers change their work hours in response to
 
 ## Working papers
 
-**Motghare, S. (2026). [Demand for AI Skills: Evidence from Job Postings Data.](files/ai_skills_paper.pdf)**\
+**Motghare, S. (2026). [Demand for AI Skills: Evidence from Job Postings Data.](files/ai_skills_paper.pdf) [[SSRN]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823838)**\
 *Job postings asking for AI skills have increased rapidly since ChatGPT, mostly within existing jobs rather than new ones.*
 
 <details>
