@@ -6,7 +6,7 @@ title: "Research"
 
 ## Published papers
 
-**Motghare, S. (2023). [Contemporaneous and Lasting Effects of Electoral Gender Quotas.](https://www.sciencedirect.com/science/article/abs/pii/S0305750X23001109) _World Development_**\
+**Motghare, S. (2023).** [Contemporaneous and Lasting Effects of Electoral Gender Quotas.](https://www.sciencedirect.com/science/article/abs/pii/S0305750X23001109) _World Development_\
 *Gender quotas in India increased women representation without large negative effects.*
 
 <details>
@@ -14,7 +14,7 @@ title: "Research"
 This paper examines several ways in which electoral gender quotas affect the political system. It uses data on reserved seat quotas for women in village councils in the Indian state of Jharkhand. Village council head positions subjected to gender quotas continue to elect more women even after the quotas are no longer binding. Gender quotas do not have spillover effects on other lower hierarchy positions in the council. They reduce electoral competitiveness, but only in the first round of elections and only at council member position. They do not affect the caste composition of the winning candidates. These results suggest that women's representation may be achieved without large negative effects and that temporary electoral gender quotas can be an effective policy tool to increase long-run women's political representation. The results are pertinent for affirmative action policies addressing other forms of discrimination.
 </details>
 
-**Motghare, S. (2021). [The long-run elasticity of labor supply: New evidence for new york city taxicab drivers.](https://www.sciencedirect.com/science/article/abs/pii/S0927537121000609) _Labour Economics_**\
+**Motghare, S. (2021).** [The long-run elasticity of labor supply: New evidence for new york city taxicab drivers.](https://www.sciencedirect.com/science/article/abs/pii/S0927537121000609) _Labour Economics_\
 *New York City taxicab drivers worked fewer hours following a wage increase.*
 
 <details>
@@ -24,7 +24,7 @@ I study how New York City taxicab drivers change their work hours in response to
 
 ## Working papers
 
-**Motghare, S. (2026). [Demand for AI Skills: Evidence from Job Postings Data.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823838)**\
+**Motghare, S. (2026).** [Demand for AI Skills: Evidence from Job Postings Data.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823838)\
 *Job postings asking for AI skills have increased rapidly since ChatGPT, mostly within existing jobs rather than new ones.*
 
 <details>
@@ -32,10 +32,10 @@ I study how New York City taxicab drivers change their work hours in response to
 We study employer demand for artificial intelligence (AI) skills in 173.2 million US job postings from January 2018 to August 2026. The share of jobs requiring AI skills rose almost fivefold, from 0.37 percent before ChatGPT to 1.82 percent in August 2026, and 80 percent of this rise came after July 2025. The share grew in every industry and state, but computer, mathematical and management occupations still hold most AI postings. Demand is higher in occupations more exposed to AI and where Claude is used more. However, almost half of high-exposure occupations have little AI demand, and changes in demand and Claude use are barely related. AI demand grew more inside existing jobs than through new AI job titles, and highly exposed occupations shifted from general software toward job-specific skills. Together, these results offer an early look at the demand side of AI adoption, and show that neither exposure nor usage fully captures where employers ask for AI skills.
 </details>
 
-**Motghare, S. (2026). AI Adoption and Labor Demand: Evidence from S&P 500 Companies. _Submitted_**\
+**Motghare, S. (2026).** AI Adoption and Labor Demand: Evidence from S&P 500 Companies. _Submitted_\
 *After companies adopt AI, more of their job openings ask for AI skills, but neither total openings nor the share in jobs most exposed to AI changes significantly.*
 
-**Motghare, S. and [Kamble, V. V.](https://vikrant-v-kamble.github.io/) (2026). [Intertemporal Elasticity of Labor Supply: Evidence from New York City Taxicab Drivers Using a New Instrument.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7288558) _Under review at Labour Economics_**\
+**Motghare, S. and [Kamble, V. V.](https://vikrant-v-kamble.github.io/) (2026).** [Intertemporal Elasticity of Labor Supply: Evidence from New York City Taxicab Drivers Using a New Instrument.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7288558) _Under review at Labour Economics_\
 *Workers work more when wages are high*
 
 <details>
@@ -43,7 +43,7 @@ We study employer demand for artificial intelligence (AI) skills in 173.2 millio
 We estimate the intertemporal elasticity of labor supply for New York City taxicab drivers using a new instrument: the type of taximeter installed in the vehicle. The two meter systems in use display different default tip percentages, generating plausibly exogenous variation in tip income and hourly pay across shifts. Assignment to the "high-default" meter raises hourly wages by 0.5 percent, entirely through tips, and increases shift hours by 0.9 percent, implying an elasticity of 1.7. These findings align with the standard neoclassical prediction that workers supply more hours when temporary pay rises and shed light on labor-supply behavior in flexible, schedule-setting work environments more broadly.
 </details>
 
-**Motghare, S. (2022). Unemployment insurance generosity and labor supply - Evidence from the COVID-19 recession**\
+**Motghare, S. (2022).** Unemployment insurance generosity and labor supply - Evidence from the COVID-19 recession\
 *Unemployment insurance during COVID-19 had a modest effect on Indiana's unemployment and likely prevented labor force exits.*
 
 <details>
@@ -58,7 +58,7 @@ knitr::include_graphics("graphs/ui_labor_supply_website_graph.png")
 ```
 </details>
 
-**Motghare, S. (2022). Equity of COVID-19-induced job loss duration**\
+**Motghare, S. (2022).** Equity of COVID-19-induced job loss duration\
 *How does the duration of unemployment during the COVID-19 pandemic vary by gender, race, and ethnicity?*
 
 <details>
@@ -68,35 +68,35 @@ I study COVID-19-induced job losses using administrative data on the universe of
 
 ## Research in progress
 
-**Motghare, S., Segal, K., [von Wachter, T.](http://www.econ.ucla.edu/tvwachter/), and Wilson, E. Experimental Evidence on the Effect of Employer Outreach on Work Sharing Participation. _In the field_**\
+**Motghare, S., Segal, K., [von Wachter, T.](http://www.econ.ucla.edu/tvwachter/), and Wilson, E.** Experimental Evidence on the Effect of Employer Outreach on Work Sharing Participation. _In the field_\
 *Work sharing lets firms cut hours instead of laying people off — does telling employers it exists change whether they use it?*
 
-**Hyman, B., Motghare, S., Segal, K., and [von Wachter, T.](http://www.econ.ucla.edu/tvwachter/) Experimental Evidence on the Effect of Case Management in the Reemployment Services and Eligibility Assessment (RESEA) Program. _In design_**\
+**Hyman, B., Motghare, S., Segal, K., and [von Wachter, T.](http://www.econ.ucla.edu/tvwachter/)** Experimental Evidence on the Effect of Case Management in the Reemployment Services and Eligibility Assessment (RESEA) Program. _In design_\
 *Do unemployed workers get back to work faster with more intensive case management?*
 
-**Motghare, S. Fiber Broadband and Local Hiring. _In progress_**\
+**Motghare, S.** Fiber Broadband and Local Hiring. _In progress_\
 *Fiber internet brings more job postings and faster hiring, mostly in denser places.*
 
-**Motghare, S. Pay Transparency Mandates and Vacancy Duration. _In progress_**\
+**Motghare, S.** Pay Transparency Mandates and Vacancy Duration. _In progress_\
 *Laws requiring pay in job ads make more ads show pay, but jobs don't fill any faster.*
 
 <!--
-**Evaluating Right-to-Work laws using Census data,** (with Ye Ji Kee and [Yong Suk Lee](https://keough.nd.edu/profile/yong-suk-lee/))\
+Evaluating Right-to-Work laws using Census data, (with Ye Ji Kee and [Yong Suk Lee](https://keough.nd.edu/profile/yong-suk-lee/))\
 *How do RTW laws affect the labor market, automation technology adoption, and firm productivity?*
 -->
 
 ## Policy reports
 
-**[Tracking AI-Related Job Loss Using Unemployment Insurance Claims Data in California](https://capolicylab.org/wp-content/uploads/2026/06/Tracking-AI-Related-Job-Loss-Using-Unemployment-Insurance-Claims-Data-in-California.pdf),** (with Hyman, B., von Wachter, T., Herrera, D., Moghadam, R., Morris, J., Motghare, S., and Segal, K.)
+[Tracking AI-Related Job Loss Using Unemployment Insurance Claims Data in California](https://capolicylab.org/wp-content/uploads/2026/06/Tracking-AI-Related-Job-Loss-Using-Unemployment-Insurance-Claims-Data-in-California.pdf), (with Hyman, B., von Wachter, T., Herrera, D., Moghadam, R., Morris, J., Motghare, S., and Segal, K.)
 
-**[Inventors and Unemployment Insurance: Understanding the Safety Net for Innovators](https://capolicylab.org/wp-content/uploads/2026/03/Inventors-and-Unemployment-Insurance.pdf),** (with Bell, A., Kancherla, S., Moghadam, R., and von Wachter, T.)
+[Inventors and Unemployment Insurance: Understanding the Safety Net for Innovators](https://capolicylab.org/wp-content/uploads/2026/03/Inventors-and-Unemployment-Insurance.pdf), (with Bell, A., Kancherla, S., Moghadam, R., and von Wachter, T.)
 
-**[Impact Evaluation: City of South Bend Commuters Trust Program](files/ct_report.pdf),** (with [Guzmán, D. B.](https://pulte.nd.edu/people/staff/danice-brown-guzman/))
+[Impact Evaluation: City of South Bend Commuters Trust Program](files/ct_report.pdf), (with [Guzmán, D. B.](https://pulte.nd.edu/people/staff/danice-brown-guzman/))
 
-**[Impact Evaluation: Community Nonprofit Partner Program - South Bend's Mayors Challenge](files/cnpp_report.pdf),** (with [Guzmán, D. B.](https://pulte.nd.edu/people/staff/danice-brown-guzman/))
+[Impact Evaluation: Community Nonprofit Partner Program - South Bend's Mayors Challenge](files/cnpp_report.pdf), (with [Guzmán, D. B.](https://pulte.nd.edu/people/staff/danice-brown-guzman/))
 
 ## Dashboard development
 
-**[California AI-Unemployment Tracker (CAIT)](https://capolicylab.org/california-ai-unemployment-tracker/)**
+[California AI-Unemployment Tracker (CAIT)](https://capolicylab.org/california-ai-unemployment-tracker/)
 
-**[South Bend Economy Database](https://lucyapps.shinyapps.io/sbeconomydb/)**
+[South Bend Economy Database](https://lucyapps.shinyapps.io/sbeconomydb/)
